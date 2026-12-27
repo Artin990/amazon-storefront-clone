@@ -31,7 +31,7 @@ export default function Header() {
         <div className="bg-[#131921] text-white flex items-center justify-between px-4 md:px-5 py-2.5 gap-3">
           <a href="#hero" className="shrink-0 flex items-center">
             <img
-              src="../../assets/amazon_logo.png"
+              src={`${import.meta.env.BASE_URL}assets/amazon_logo.png`}
               alt=""
               className="w-[95px] md:w-[105px]"
             />
@@ -84,7 +84,7 @@ export default function Header() {
           </form>
 
           <div className="hidden lg:flex items-center gap-1 font-semibold text-sm shrink-0 cursor-pointer p-1.5">
-            <img src="../../assets/us_flag.png" alt="" className="w-6" />
+            <img src={`${import.meta.env.BASE_URL}assets/us_flag.png`} alt="" className="w-6" />
             <span>EN</span>
             <ChevronDown className="w-3.5 h-3.5 text-gray-300" />
           </div>

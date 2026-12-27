@@ -2,12 +2,12 @@ import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
-  "../../../assets/header1.jpg",
-  "../../../assets/header2.jpg",
-  "../../../assets/header3.jpg",
-  "../../../assets/header4.jpg",
-  "../../../assets/header5.jpg",
-  "../../../assets/header6.jpg",
+  `${import.meta.env.BASE_URL}assets/header1.jpg`,
+  `${import.meta.env.BASE_URL}assets/header2.jpg`,
+  `${import.meta.env.BASE_URL}assets/header3.jpg`,
+  `${import.meta.env.BASE_URL}assets/header4.jpg`,
+  `${import.meta.env.BASE_URL}assets/header5.jpg`,
+  `${import.meta.env.BASE_URL}assets/header6.jpg`,
 ];
 
 export default function HeroSlider() {
